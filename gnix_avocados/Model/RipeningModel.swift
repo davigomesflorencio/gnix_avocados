@@ -8,14 +8,11 @@
 import SwiftUI
 
 struct Ripening: Identifiable{
-  var id:UUID
-  var title:String
-  var headline:String
+  var id:UUID = UUID()
   var image:String
-  var rating:Int
-  var serves:Int
-  var preparation:Int
-  var cooking:Int
-  var instructions:[String]
-  var ingredients:[String]
+  var stage:String
+  var title:String
+  var description:String
+  var ripeness:String
+  var instruction:String
 }

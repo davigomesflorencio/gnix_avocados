@@ -7,12 +7,9 @@
 
 import SwiftUI
 
-struct IconModifier: View {
-    var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
-    }
-}
-
-#Preview {
-    IconModifier()
+struct IconModifier: ViewModifier {
+  func body(content: Content) -> some View {
+    content
+      .frame(width: 42, height: 42, alignment: .center)
+  }
 }

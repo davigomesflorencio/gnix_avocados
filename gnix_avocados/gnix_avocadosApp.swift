@@ -11,7 +11,7 @@ import SwiftUI
 struct gnix_avocadosApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AppView()
         }
     }
 }

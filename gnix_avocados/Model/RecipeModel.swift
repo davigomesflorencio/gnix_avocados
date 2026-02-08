@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct Recipe: Identifiable{
-  var id:UUID
+  var id:UUID = UUID()
   var title:String
   var headline:String
   var image:String

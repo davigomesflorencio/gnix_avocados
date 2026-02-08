@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct Fact : Identifiable {
-  var id:UUID
+  var id:UUID = UUID()
   var image :String
   var content:String
 }

@@ -7,12 +7,11 @@
 
 import SwiftUI
 
-struct TitleModifier: View {
-    var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
-    }
-}
-
-#Preview {
-    TitleModifier()
+struct TitleModifier: ViewModifier {
+  func body(content: Content) -> some View {
+    content
+      .font(.system(.title, design: .serif))
+      .foregroundColor(Color("ColorGreenAdaptive"))
+      .padding(8)
+  }
 }
